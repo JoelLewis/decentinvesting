@@ -26,7 +26,7 @@ Content links to external resources (Wikipedia, Vanguard, IRS) for deeper learni
 
 ## 3. Technical Stack
 
-Astro (static output) with Svelte 5 islands, MDX content collections (`src/content.config.ts`), Tailwind CSS 3 (sage/amber palette in `tailwind.config.mjs`), and D3 for charts. Deployed to Cloudflare as static assets (`wrangler.jsonc` -> `dist/`). Package manager: pnpm (pinned via `packageManager`). `gsap` is listed in `package.json` but not imported anywhere in `src/`.
+Astro (static output) with Svelte 5 islands, MDX content collections (`src/content.config.ts`), Tailwind CSS 3 (sage/amber palette in `tailwind.config.mjs`), and D3 for charts. Deployed to Cloudflare as static assets (`wrangler.jsonc` -> `dist/`). Package manager: pnpm (pinned via `packageManager`).
 
 Layout: pages in `src/pages/`, layouts in `src/layouts/`, components in `src/components/{interactive,visualizations,navigation,content,layout,ui}/`, shared logic in `src/lib/` (`constants.ts`, `calculations.ts`).
 
