@@ -1,3 +1,12 @@
 allowBuilds:
   esbuild: true
   sharp: true
+overrides:
+  # Transitive advisories where parents lag (see audit 2026-12)
+  "picomatch@<2.3.2": "^2.3.2"
+  "picomatch@>=3 <4.0.4": "^4.0.4"
+  "yaml@<2.8.3": "^2.8.3"
+  "esbuild@<0.28.1": "^0.28.1"
+  "postcss-selector-parser@<6.1.6": "^6.1.6"
+  "css-what@<8.1.0": "^8.1.0"
+  "domutils@<4.0.3": "^4.0.3"
