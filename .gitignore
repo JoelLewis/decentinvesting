@@ -6,3 +6,8 @@ dist
 .agents/
 desktop.ini
 manim/output/
+
+.env
+.env.*
+.dev.vars
+.dev.vars.*
