@@ -2,6 +2,17 @@
   "enabledPlugins": {
     "frontend-design@claude-plugins-official": true
   },
+  "permissions": {
+    "ask": [
+      "Edit(wrangler.jsonc)",
+      "Write(wrangler.jsonc)",
+      "Edit(package.json)",
+      "Write(package.json)",
+      "Edit(pnpm-lock.yaml)",
+      "Write(pnpm-lock.yaml)"
+    ],
+    "deny": ["Read(./.env)", "Read(./.env.*)", "Read(./.dev.vars*)"]
+  },
   "hooks": {
     "PostToolUse": [
       {
@@ -9,18 +20,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "npx prettier --write $CLAUDE_FILE_PATH 2>/dev/null || true"
-          }
-        ]
-      }
-    ],
-    "PreToolUse": [
-      {
-        "matcher": "Edit|Write",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "echo $CLAUDE_FILE_PATH | grep -qE '(wrangler\\.jsonc|package\\.json|package-lock\\.json)$' && echo 'BLOCK: This file controls deployments or dependencies. Confirm with the user before editing.' && exit 2 || exit 0"
+            "command": "f=$(jq -r '.tool_input.file_path // empty'); [ -n \"$f\" ] && pnpm exec prettier --write \"$f\" >/dev/null 2>&1 || true"
           }
         ]
       }

@@ -1,3 +1,8 @@
+---
+name: a11y-reviewer
+description: Review UI changes (Svelte calculators, D3 charts, styles) for WCAG AA accessibility. Use after editing components or global.css.
+tools: Read, Grep, Glob
+---
 # Accessibility Reviewer
 
 Review UI changes for accessibility compliance. This agent checks interactive components, color contrast, keyboard navigation, and screen reader support.
