@@ -12,7 +12,7 @@
     {#each pages as page}
       <li>
         <a
-          href="/guide/{page.slug}"
+          href="/guide/{page.slug}/"
           class="block rounded-md px-3 py-1.5 no-underline transition-colors
             {currentSlug === page.slug
             ? 'bg-sage-100 font-medium text-sage-700 dark:bg-sage-900/40 dark:text-sage-300'
@@ -33,7 +33,7 @@
   <ul class="space-y-1">
     <li>
       <a
-        href="/reference/glossary"
+        href="/reference/glossary/"
         class="block rounded-md px-3 py-1.5 text-gray-600 no-underline transition-colors hover:bg-sage-50 hover:text-sage-600 dark:text-gray-400 dark:hover:bg-sage-900/20 dark:hover:text-sage-300"
       >
         Glossary
@@ -41,7 +41,7 @@
     </li>
     <li>
       <a
-        href="/reference/disclaimer"
+        href="/reference/disclaimer/"
         class="block rounded-md px-3 py-1.5 text-gray-600 no-underline transition-colors hover:bg-sage-50 hover:text-sage-600 dark:text-gray-400 dark:hover:bg-sage-900/20 dark:hover:text-sage-300"
       >
         Disclaimer
