@@ -116,10 +116,7 @@ export function debtPayoff(
       totalInterest += interest;
       debt.remaining += interest;
 
-      const payment = Math.min(
-        debt.remaining,
-        debt.minimum + (debt === target ? extra : 0),
-      );
+      const payment = Math.min(debt.remaining, debt.minimum + (debt === target ? extra : 0));
       debt.remaining -= payment;
 
       if (debt === target) {

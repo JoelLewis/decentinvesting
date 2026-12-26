@@ -31,9 +31,9 @@
   <div class="mb-6 grid grid-cols-2 gap-4 sm:grid-cols-5">
     <CurrencyInput bind:value={annualContribution} label="Annual contribution" step={500} />
     <label class="block">
-      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-        >Current tax rate (%)</span
-      >
+      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">
+        Current tax rate (%)
+      </span>
       <input
         type="number"
         bind:value={currentRate}
@@ -44,9 +44,9 @@
       />
     </label>
     <label class="block">
-      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-        >Future tax rate (%)</span
-      >
+      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">
+        Future tax rate (%)
+      </span>
       <input
         type="number"
         bind:value={futureRate}
@@ -57,9 +57,9 @@
       />
     </label>
     <label class="block">
-      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-        >Annual return (%)</span
-      >
+      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">
+        Annual return (%)
+      </span>
       <input
         type="number"
         bind:value={annualReturn}
@@ -70,9 +70,9 @@
       />
     </label>
     <label class="block">
-      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-        >Years to retirement</span
-      >
+      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">
+        Years to retirement
+      </span>
       <input
         type="number"
         bind:value={years}
@@ -88,9 +88,9 @@
     <div>
       <div class="mb-1 flex justify-between text-sm">
         <span class="font-medium text-sage-700 dark:text-sage-300">Roth (after-tax value)</span>
-        <span class="font-bold text-gray-900 dark:text-gray-100"
-          >${result.rothFinal.toLocaleString()}</span
-        >
+        <span class="font-bold text-gray-900 dark:text-gray-100">
+          ${result.rothFinal.toLocaleString()}
+        </span>
       </div>
       <div class="h-6 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
         <div
@@ -104,12 +104,12 @@
     </div>
     <div>
       <div class="mb-1 flex justify-between text-sm">
-        <span class="font-medium text-blue-700 dark:text-blue-300"
-          >Traditional (after-tax value)</span
-        >
-        <span class="font-bold text-gray-900 dark:text-gray-100"
-          >${result.traditionalFinal.toLocaleString()}</span
-        >
+        <span class="font-medium text-blue-700 dark:text-blue-300">
+          Traditional (after-tax value)
+        </span>
+        <span class="font-bold text-gray-900 dark:text-gray-100">
+          ${result.traditionalFinal.toLocaleString()}
+        </span>
       </div>
       <div class="h-6 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
         <div

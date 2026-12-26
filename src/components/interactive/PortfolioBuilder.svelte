@@ -36,9 +36,9 @@
       <span class="text-sm font-medium text-gray-700 dark:text-gray-300">{age} years old</span>
     </label>
     <label class="block">
-      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-        >Risk tolerance</span
-      >
+      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">
+        Risk tolerance
+      </span>
       <input
         type="range"
         bind:value={riskTolerance}

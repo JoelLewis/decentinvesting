@@ -70,9 +70,11 @@
     {#each debts as debt, i}
       <div class="grid grid-cols-5 items-end gap-2">
         <label class="block">
-          {#if i === 0}<span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-              >Name</span
-            >{/if}
+          {#if i === 0}<span
+              class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
+            >
+              Name
+            </span>{/if}
           <input
             type="text"
             value={debt.name}
@@ -81,9 +83,11 @@
           />
         </label>
         <label class="block">
-          {#if i === 0}<span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-              >Balance</span
-            >{/if}
+          {#if i === 0}<span
+              class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
+            >
+              Balance
+            </span>{/if}
           <input
             type="text"
             inputmode="decimal"
@@ -95,9 +99,11 @@
           />
         </label>
         <label class="block">
-          {#if i === 0}<span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-              >Rate</span
-            >{/if}
+          {#if i === 0}<span
+              class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
+            >
+              Rate
+            </span>{/if}
           <input
             type="number"
             value={debt.rate * 100}
@@ -110,9 +116,11 @@
           />
         </label>
         <label class="block">
-          {#if i === 0}<span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-              >Minimum</span
-            >{/if}
+          {#if i === 0}<span
+              class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
+            >
+              Minimum
+            </span>{/if}
           <input
             type="text"
             inputmode="decimal"
@@ -128,8 +136,10 @@
             <button
               onclick={() => removeDebt(i)}
               class="cursor-pointer px-2 py-1.5 text-sm text-red-500 hover:text-red-700 dark:text-red-400 dark:hover:text-red-300"
-              aria-label="Remove {debt.name}">&times;</button
+              aria-label="Remove {debt.name}"
             >
+              &times;
+            </button>
           {/if}
         </div>
       </div>
@@ -140,8 +150,9 @@
     <button
       onclick={addDebt}
       class="cursor-pointer text-sm font-medium text-sage-600 hover:text-sage-700 dark:text-sage-400 dark:hover:text-sage-300"
-      >+ Add debt</button
     >
+      + Add debt
+    </button>
     <div class="ml-auto w-48">
       <CurrencyInput bind:value={extraPayment} label="Extra monthly payment" step={50} />
     </div>
@@ -192,9 +203,9 @@
       class="mt-4 rounded-lg border border-sage-200 bg-sage-50 p-3 text-center dark:border-sage-800 dark:bg-sage-950/40"
     >
       <p class="text-sm font-medium text-sage-800 dark:text-sage-300">
-        Avalanche saves <strong class="text-base text-sage-700 dark:text-sage-300"
-          >${interestDiff.toLocaleString()}</strong
-        > more in interest.
+        Avalanche saves <strong class="text-base text-sage-700 dark:text-sage-300">
+          ${interestDiff.toLocaleString()}
+        </strong> more in interest.
       </p>
       <p class="mt-1 text-xs text-gray-500 dark:text-gray-400">
         But the snowball gives faster wins — pick what fits your psychology.

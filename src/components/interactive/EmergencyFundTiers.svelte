@@ -22,9 +22,9 @@
   <div class="mb-6 grid max-w-md grid-cols-2 gap-4">
     <CurrencyInput bind:value={monthlyExpenses} label="Monthly expenses" min={500} step={500} />
     <label class="block">
-      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-        >Months of coverage</span
-      >
+      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">
+        Months of coverage
+      </span>
       <input
         type="range"
         bind:value={months}

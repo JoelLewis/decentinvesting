@@ -25,9 +25,9 @@
     <CurrencyInput bind:value={principal} label="Starting amount" step={1000} />
     <CurrencyInput bind:value={monthly} label="Monthly contribution" step={50} />
     <label class="block">
-      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-        >Annual return (%)</span
-      >
+      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">
+        Annual return (%)
+      </span>
       <input
         type="number"
         bind:value={rate}
