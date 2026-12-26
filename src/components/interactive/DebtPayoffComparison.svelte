@@ -79,7 +79,7 @@
             type="text"
             value={debt.name}
             oninput={(e) => updateDebt(i, 'name', (e.target as HTMLInputElement).value)}
-            class="w-full rounded border border-gray-300 bg-white px-2 py-1.5 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100"
+            class="w-full rounded-sm border border-gray-300 bg-white px-2 py-1.5 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100"
           />
         </label>
         <label class="block">
@@ -95,7 +95,7 @@
             oninput={(e) => handleCellInput(i, 'balance', e)}
             onfocus={(e) => startCellEdit(`balance-${i}`, debt.balance, e)}
             onblur={endCellEdit}
-            class="w-full rounded border border-gray-300 bg-white px-2 py-1.5 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100"
+            class="w-full rounded-sm border border-gray-300 bg-white px-2 py-1.5 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100"
           />
         </label>
         <label class="block">
@@ -112,7 +112,7 @@
             min="0"
             max="100"
             step="0.5"
-            class="w-full rounded border border-gray-300 bg-white px-2 py-1.5 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100"
+            class="w-full rounded-sm border border-gray-300 bg-white px-2 py-1.5 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100"
           />
         </label>
         <label class="block">
@@ -128,7 +128,7 @@
             oninput={(e) => handleCellInput(i, 'minimum', e)}
             onfocus={(e) => startCellEdit(`minimum-${i}`, debt.minimum, e)}
             onblur={endCellEdit}
-            class="w-full rounded border border-gray-300 bg-white px-2 py-1.5 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100"
+            class="w-full rounded-sm border border-gray-300 bg-white px-2 py-1.5 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100"
           />
         </label>
         <div>

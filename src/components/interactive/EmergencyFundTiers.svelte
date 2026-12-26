@@ -57,7 +57,7 @@
       {#each result.tiers as tier, i}
         {@const widthPct = (tier.amount / result.total) * 100}
         <div
-          class="border {tierColors[i]} rounded transition-all duration-300"
+          class="border {tierColors[i]} rounded-sm transition-all duration-300"
           style="width: {widthPct}%"
           title="{tier.name}: ${tier.amount.toLocaleString()} ({tier.months} mo)"
         ></div>
