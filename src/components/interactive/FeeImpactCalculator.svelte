@@ -22,9 +22,9 @@
   <div class="mb-6 grid grid-cols-2 gap-4 sm:grid-cols-5">
     <CurrencyInput bind:value={principal} label="Starting amount" step={10000} />
     <label class="block">
-      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-        >Annual return (%)</span
-      >
+      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">
+        Annual return (%)
+      </span>
       <input
         type="number"
         bind:value={annualReturn}
@@ -45,9 +45,9 @@
       />
     </label>
     <label class="block">
-      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-        >Low fee (%)</span
-      >
+      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">
+        Low fee (%)
+      </span>
       <input
         type="number"
         bind:value={feeA}
@@ -58,9 +58,9 @@
       />
     </label>
     <label class="block">
-      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400"
-        >High fee (%)</span
-      >
+      <span class="mb-1 block text-xs font-medium text-gray-600 dark:text-gray-400">
+        High fee (%)
+      </span>
       <input
         type="number"
         bind:value={feeB}
