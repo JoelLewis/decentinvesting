@@ -58,6 +58,6 @@
   }
 </script>
 
-<span bind:this={container} class="font-bold tabular-nums text-sage-700 dark:text-sage-400">
+<span bind:this={container} class="font-bold text-sage-700 tabular-nums dark:text-sage-400">
   {prefix}{displayValue.toLocaleString()}{suffix}
 </span>

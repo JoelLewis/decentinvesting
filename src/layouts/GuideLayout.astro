@@ -40,30 +40,26 @@ const nextPage = currentIndex < GUIDE_PAGES.length - 1 ? GUIDE_PAGES[currentInde
 
       <!-- Prev / Next navigation -->
       <nav class="mt-12 flex justify-between border-t border-gray-200 pt-6 dark:border-gray-700">
-        {
-          prevPage ? (
-            <a
-              href={`/guide/${prevPage.slug}/`}
-              class="text-sm text-sage-600 no-underline hover:text-sage-700 dark:text-sage-400 dark:hover:text-sage-300"
-            >
-              &larr; {prevPage.title}
-            </a>
-          ) : (
-            <span />
-          )
-        }
-        {
-          nextPage ? (
-            <a
-              href={`/guide/${nextPage.slug}/`}
-              class="text-sm text-sage-600 no-underline hover:text-sage-700 dark:text-sage-400 dark:hover:text-sage-300"
-            >
-              {nextPage.title} &rarr;
-            </a>
-          ) : (
-            <span />
-          )
-        }
+        {prevPage ? (
+          <a
+            href={`/guide/${prevPage.slug}/`}
+            class="text-sm text-sage-600 no-underline hover:text-sage-700 dark:text-sage-400 dark:hover:text-sage-300"
+          >
+            &larr; {prevPage.title}
+          </a>
+        ) : (
+          <span />
+        )}
+        {nextPage ? (
+          <a
+            href={`/guide/${nextPage.slug}/`}
+            class="text-sm text-sage-600 no-underline hover:text-sage-700 dark:text-sage-400 dark:hover:text-sage-300"
+          >
+            {nextPage.title} &rarr;
+          </a>
+        ) : (
+          <span />
+        )}
       </nav>
 
       <!-- Disclaimer footer -->
@@ -76,14 +72,10 @@ const nextPage = currentIndex < GUIDE_PAGES.length - 1 ? GUIDE_PAGES[currentInde
     </article>
 
     <!-- Table of Contents (hidden on mobile/tablet) -->
-    {
-      headings.length > 0 && (
-        <aside class="hidden w-48 shrink-0 xl:block">
-          <div class="sticky top-20">
-            <TableOfContents headings={headings.filter((h) => h.depth <= 3)} />
-          </div>
-        </aside>
-      )
-    }
+    {headings.length > 0 && <aside class="hidden w-48 shrink-0 xl:block">
+      <div class="sticky top-20">
+        <TableOfContents headings={headings.filter((h) => h.depth <= 3)} />
+      </div>
+    </aside>}
   </div>
 </BaseLayout>

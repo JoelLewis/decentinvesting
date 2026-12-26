@@ -21,10 +21,7 @@ const { src, poster, alt, width = 800, height = 450 } = Astro.props;
     aria-label={alt}
   >
     <source src={src} type={src.endsWith('.webm') ? 'video/webm' : 'video/mp4'} />
-    <p>
-      Your browser does not support video playback.
-      <a href={src}>Download the video</a>.
-    </p>
+    <p>Your browser does not support video playback. <a href={src}>Download the video</a>.</p>
   </video>
   <figcaption class="mt-2 text-center text-sm text-gray-500">
     {alt}

@@ -47,9 +47,10 @@ Layout: pages in `src/pages/`, layouts in `src/layouts/`, components in `src/com
 pnpm dev       # Astro dev server (localhost:4321)
 pnpm build     # Production build -> dist/
 pnpm preview   # Preview production build locally
+pnpm format:check  # Prettier check (not enforced in CI)
 ```
 
-There are no lint, typecheck, or test scripts. `pnpm build` is the verification step; format with Prettier (`pnpm exec prettier --write <file>`; a hook does this on edit).
+There are no lint, typecheck, or test scripts. `pnpm build` is the verification step. Format with Prettier: `pnpm format` (write) or `pnpm format:check`; a hook also formats on edit. `.prettierrc` sets `astroCompressHTML: "html"` to mirror `compressHTML: true` in `astro.config.mjs`, so formatting `.astro` files never changes rendered whitespace; keep the two in sync.
 
 ## 6. Deployment
 

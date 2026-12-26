@@ -23,7 +23,7 @@
     <span
       id="{term}-tooltip"
       role="tooltip"
-      class="absolute bottom-full left-1/2 z-50 mb-2 max-w-xs -translate-x-1/2 whitespace-normal rounded-lg bg-gray-800 px-3 py-2 text-xs text-white shadow-lg"
+      class="absolute bottom-full left-1/2 z-50 mb-2 max-w-xs -translate-x-1/2 rounded-lg bg-gray-800 px-3 py-2 text-xs whitespace-normal text-white shadow-lg"
     >
       {definition}
       {#if href}
