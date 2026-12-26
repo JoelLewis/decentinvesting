@@ -4,6 +4,11 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # Tailwind 4 is a real migration (config, postcss, @apply/@tailwind in global.css); revisit when scheduled.
+      - dependency-name: tailwindcss
+        update-types:
+          - version-update:semver-major
     groups:
       minor-and-patch:
         update-types:
