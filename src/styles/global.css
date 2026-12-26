@@ -1,6 +1,47 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* Only scan src/ for class names (same scope as the old Tailwind 3 `content` glob). */
+@import 'tailwindcss' source('..');
+
+/* Class-based dark mode: toggled via .dark on <html>. */
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-sage-50: #f4f7f5;
+  --color-sage-100: #e6ede8;
+  --color-sage-200: #cddbd1;
+  --color-sage-300: #a8c2af;
+  --color-sage-400: #7da588;
+  --color-sage-500: #4a7c59;
+  --color-sage-600: #3d6b4c;
+  --color-sage-700: #2f5a3f;
+  --color-sage-800: #284a35;
+  --color-sage-900: #213d2c;
+  --color-sage-950: #112118;
+
+  --color-amber-400: #fbbf24;
+  --color-amber-500: #f59e0b;
+
+  --font-sans:
+    system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    'Noto Sans', sans-serif;
+}
+
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+}
 
 @layer base {
   html {
@@ -23,13 +64,13 @@
     @apply text-3xl sm:text-4xl;
   }
   h2 {
-    @apply mb-4 mt-12 text-2xl sm:text-3xl;
+    @apply mt-12 mb-4 text-2xl sm:text-3xl;
   }
   h3 {
-    @apply mb-3 mt-8 text-xl sm:text-2xl;
+    @apply mt-8 mb-3 text-xl sm:text-2xl;
   }
   h4 {
-    @apply mb-2 mt-6 text-lg font-semibold;
+    @apply mt-6 mb-2 text-lg font-semibold;
   }
 
   a {
@@ -73,11 +114,11 @@
   }
 
   blockquote {
-    @apply my-4 border-l-4 border-sage-300 pl-4 italic text-gray-600;
+    @apply my-4 border-l-4 border-sage-300 pl-4 text-gray-600 italic;
   }
 
   code {
-    @apply rounded bg-gray-100 px-1.5 py-0.5 font-mono text-sm;
+    @apply rounded-sm bg-gray-100 px-1.5 py-0.5 font-mono text-sm;
   }
 
   strong {
@@ -97,48 +138,54 @@
   }
 }
 
-/* Dark mode support — toggled via .dark class on <html> */
-.dark body {
-  @apply bg-gray-950 text-gray-100;
-}
+/*
+  Dark mode support — toggled via .dark class on <html>.
+  Kept in the base layer so utilities (including hover: and dark: variants) always win over
+  these element defaults, as they do for the light-mode rules above.
+*/
+@layer base {
+  .dark body {
+    @apply bg-gray-950 text-gray-100;
+  }
 
-.dark h1,
-.dark h2,
-.dark h3,
-.dark h4 {
-  @apply text-gray-100;
-}
+  .dark h1,
+  .dark h2,
+  .dark h3,
+  .dark h4 {
+    @apply text-gray-100;
+  }
 
-.dark a {
-  @apply text-sage-400 decoration-sage-700 hover:text-sage-300 hover:decoration-sage-500;
-}
+  .dark a {
+    @apply text-sage-400 decoration-sage-700 hover:text-sage-300 hover:decoration-sage-500;
+  }
 
-.dark th {
-  @apply border-gray-700 bg-gray-800;
-}
+  .dark th {
+    @apply border-gray-700 bg-gray-800;
+  }
 
-.dark td {
-  @apply border-gray-800;
-}
+  .dark td {
+    @apply border-gray-800;
+  }
 
-.dark tr:hover td {
-  @apply bg-gray-900/50;
-}
+  .dark tr:hover td {
+    @apply bg-gray-900/50;
+  }
 
-.dark blockquote {
-  @apply border-sage-700 text-gray-400;
-}
+  .dark blockquote {
+    @apply border-sage-700 text-gray-400;
+  }
 
-.dark code {
-  @apply bg-gray-800 text-gray-200;
-}
+  .dark code {
+    @apply bg-gray-800 text-gray-200;
+  }
 
-/* Dark mode form inputs */
-.dark input[type='text'],
-.dark input[type='number'] {
-  @apply border-gray-600 bg-gray-800 text-gray-100;
-}
+  /* Dark mode form inputs */
+  .dark input[type='text'],
+  .dark input[type='number'] {
+    @apply border-gray-600 bg-gray-800 text-gray-100;
+  }
 
-.dark input[type='range'] {
-  @apply accent-sage-400;
+  .dark input[type='range'] {
+    @apply accent-sage-400;
+  }
 }

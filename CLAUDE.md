@@ -26,14 +26,14 @@ Content links to external resources (Wikipedia, Vanguard, IRS) for deeper learni
 
 ## 3. Technical Stack
 
-Astro (static output) with Svelte 5 islands, MDX content collections (`src/content.config.ts`), Tailwind CSS 3 (sage/amber palette in `tailwind.config.mjs`), and D3 for charts. Deployed to Cloudflare as static assets (`wrangler.jsonc` -> `dist/`). Package manager: pnpm (pinned via `packageManager`).
+Astro (static output) with Svelte 5 islands, MDX content collections (`src/content.config.ts`), Tailwind CSS 4 via `@tailwindcss/vite` (sage/amber palette in the `@theme` block of `src/styles/global.css`), and D3 for charts. Deployed to Cloudflare as static assets (`wrangler.jsonc` -> `dist/`). Package manager: pnpm (pinned via `packageManager`).
 
 Layout: pages in `src/pages/`, layouts in `src/layouts/`, components in `src/components/{interactive,visualizations,navigation,content,layout,ui}/`, shared logic in `src/lib/` (`constants.ts`, `calculations.ts`).
 
 ## 4. Conventions
 
-- **Colors**: Custom `sage` palette (50–950) and `amber` accents in `tailwind.config.mjs`. Intentionally "approachable, not finance bro."
-- **Dark mode**: Class-based (`darkMode: 'class'`). Toggled via JS on `<html>`, persisted to `localStorage`. Init script in `<head>` prevents flash.
+- **Colors**: Custom `sage` palette (50–950) and `amber` accents in the `@theme` block of `src/styles/global.css`. Intentionally "approachable, not finance bro."
+- **Dark mode**: Class-based (`@custom-variant dark` in `global.css`). Toggled via JS on `<html>`, persisted to `localStorage`. Init script in `<head>` prevents flash.
 - **Component categories**: Interactive calculators go in `components/interactive/`, D3 charts in `components/visualizations/`, reusable content elements in `components/content/`.
 - **Svelte hydration**: Use `client:load` for above-fold interactive components, `client:visible` for below-fold to reduce initial JS.
 - **Content edits**: Guide chapters in `src/content/guide/*.mdx`. Frontmatter must include `title`, `description`, `order`.
