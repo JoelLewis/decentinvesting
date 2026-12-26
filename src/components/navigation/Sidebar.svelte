@@ -5,7 +5,7 @@
 </script>
 
 <nav class="text-sm" aria-label="Guide navigation">
-  <h3 class="mb-3 text-xs font-semibold uppercase tracking-wider text-gray-900 dark:text-gray-100">
+  <h3 class="mb-3 text-xs font-semibold tracking-wider text-gray-900 uppercase dark:text-gray-100">
     The Guide
   </h3>
   <ul class="space-y-1">
@@ -26,7 +26,7 @@
   </ul>
 
   <h3
-    class="mb-3 mt-6 text-xs font-semibold uppercase tracking-wider text-gray-900 dark:text-gray-100"
+    class="mt-6 mb-3 text-xs font-semibold tracking-wider text-gray-900 uppercase dark:text-gray-100"
   >
     Reference
   </h3>

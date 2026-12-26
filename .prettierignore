@@ -1,0 +1,10 @@
+# Generated or tool-managed files
+pnpm-lock.yaml
+pnpm-workspace.yaml
+dist/
+.astro/
+.wrangler/
+manim/output/
+
+# Agent tooling (prompts and settings, not site source)
+.claude/

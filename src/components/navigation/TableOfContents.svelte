@@ -5,7 +5,7 @@
 </script>
 
 <nav class="text-xs" aria-label="On this page">
-  <h3 class="mb-3 font-semibold uppercase tracking-wider text-gray-900 dark:text-gray-100">
+  <h3 class="mb-3 font-semibold tracking-wider text-gray-900 uppercase dark:text-gray-100">
     On this page
   </h3>
   <ul class="space-y-1.5">
